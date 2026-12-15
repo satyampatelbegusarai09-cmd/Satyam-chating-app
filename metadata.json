@@ -1,0 +1,6 @@
+{
+  "name": "Satyam-Chating",
+  "description": "Real-time Android messaging app with Google Sign-In, instant chat, image/video/link sharing, contacts, notifications, and admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
